@@ -1,3 +1,9 @@
+> **项目已迁移**
+>
+> 此仓库已归档，不再维护。新版 Kotlin/JVM + Compose Desktop 项目位于
+> **[前往新版仓库](https://github.com/xuMingHai1/m3u8-downloader)**
+>
+> 旧版 Java 项目内容仅作历史参考。
 # M3U8 下载器
 
 使用 Java 开发的 M3U8 视频下载桌面应用，目标是尽可能快速、完整地下载并合并视频。
